@@ -1,0 +1,10 @@
+{
+  "name": "Biruh ESSLCE",
+  "short_name": "Biruh",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#10233f",
+  "description": "Ethiopian secondary school examination preparation",
+  "icons": []
+}

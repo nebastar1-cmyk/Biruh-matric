@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10233f">
+  <meta name="description" content="Biruh ESSLCE - Ethiopian secondary school examination preparation">
+  <title>Biruh ESSLCE</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">B</div><div><strong>Biruh ESSLCE</strong><small>Learn • Practise • Succeed</small></div></div>
+    <button id="installBtn" class="ghost hidden">Install app</button>
+  </header>
+  <main>
+    <section id="homeView" class="view active">
+      <div class="hero">
+        <div><p class="eyebrow">YOUR LEARNING SPACE</p><h1>Make today<br>count.</h1><p class="muted light">Build understanding, practise consistently, and track your progress.</p></div>
+        <div class="hero-art" aria-hidden="true">✦</div>
+      </div>
+      <div class="stats">
+        <article class="stat"><span>Questions answered</span><strong id="answeredCount">0</strong></article>
+        <article class="stat"><span>Correct answers</span><strong id="correctCount">0</strong></article>
+        <article class="stat"><span>Accuracy</span><strong id="accuracy">0%</strong></article>
+      </div>
+      <div class="section-head"><div><p class="eyebrow">START LEARNING</p><h2>Your subjects</h2></div><span class="pill">Grade 12 · Natural Science</span></div>
+      <div id="subjectGrid" class="subject-grid"></div>
+      <div class="section-head"><div><p class="eyebrow">QUICK ACCESS</p><h2>Keep moving</h2></div></div>
+      <div class="quick-grid">
+        <button class="quick-card" data-view="practiceView"><span class="quick-icon">✎</span><b>Practice questions</b><small>Check what you know</small></button>
+        <button class="quick-card" data-view="examView"><span class="quick-icon">◷</span><b>Mock exam</b><small>Try a timed session</small></button>
+      </div>
+      <p class="notice">Starter version: sample questions only. Official syllabus and past-paper content will be added after verification and permission checks.</p>
+    </section>
+
+    <section id="subjectView" class="view">
+      <button class="back" data-view="homeView">← Dashboard</button>
+      <p class="eyebrow">SUBJECT</p><h1 id="subjectTitle">Mathematics</h1>
+      <p class="muted">Choose a topic to begin practising.</p>
+      <div id="topicList" class="topic-list"></div>
+    </section>
+
+    <section id="practiceView" class="view">
+      <button class="back" data-view="homeView">← Dashboard</button>
+      <p class="eyebrow">PRACTICE MODE</p><h1>Test your understanding</h1>
+      <p class="muted">Choose a subject and answer a question. Read the explanation after submitting.</p>
+      <label for="practiceSubject">Subject</label>
+      <select id="practiceSubject"></select>
+      <div id="questionCard" class="question-card"></div>
+    </section>
+
+    <section id="examView" class="view">
+      <button class="back" data-view="homeView">← Dashboard</button>
+      <p class="eyebrow">EXAM PRACTICE</p><h1>Mini mock exam</h1>
+      <p class="muted">A short demonstration exam with 5 sample questions. This is not an official ESSLCE paper.</p>
+      <div class="exam-panel">
+        <div class="exam-meta"><span id="examProgress">Ready</span><span id="examTimer">05:00</span></div>
+        <div class="progress"><div id="examBar"></div></div>
+        <div id="examQuestion"></div>
+        <div class="actions"><button id="startExam" class="primary">Start exam</button><button id="nextExam" class="primary hidden">Next question</button><button id="submitExam" class="secondary hidden">Submit exam</button></div>
+        <div id="examResult" class="result hidden"></div>
+      </div>
+    </section>
+
+    <section id="progressView" class="view">
+      <button class="back" data-view="homeView">← Dashboard</button>
+      <p class="eyebrow">YOUR ACTIVITY</p><h1>Learning progress</h1>
+      <div class="stats progress-stats">
+        <article class="stat"><span>Answered</span><strong id="pAnswered">0</strong></article>
+        <article class="stat"><span>Correct</span><strong id="pCorrect">0</strong></article>
+      </div>
+      <div class="panel"><h3>Accuracy</h3><div class="progress tall"><div id="accuracyBar"></div></div><p id="accuracyText" class="muted">Answer questions to see your progress.</p></div>
+      <div class="panel"><h3>Next step</h3><p class="muted">Practise a topic, review the explanation, and return to questions you found difficult.</p><button class="primary" data-view="practiceView">Continue practising</button></div>
+    </section>
+  </main>
+  <nav class="bottom-nav">
+    <button class="nav-item selected" data-view="homeView"><span>⌂</span>Home</button>
+    <button class="nav-item" data-view="practiceView"><span>✎</span>Practice</button>
+    <button class="nav-item" data-view="examView"><span>◷</span>Mock exam</button>
+    <button class="nav-item" data-view="progressView"><span>▥</span>Progress</button>
+  </nav>
+  <script src="app.js"></script>
+</body>
+</html>
