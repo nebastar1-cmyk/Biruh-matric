@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <title>Biruh ESSLCE | Personal Study</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">B</span><span>Biruh <small>ESSLCE</small></span></a>
+  <button id="installBtn" class="btn btn-quiet hidden">Install app</button>
+</header>
+<main class="container">
+  <section class="welcome">
+    <div><p class="eyebrow">YOUR PERSONAL STUDY SPACE</p><h1>Learn smarter.<br><em>Prepare with purpose.</em></h1>
+    <p class="muted">Your textbooks, short notes, practice and mock exams in one place.</p></div>
+    <div class="welcome-art" aria-hidden="true">✦</div>
+  </section>
+
+  <section class="stats">
+    <article class="stat"><span>Questions answered</span><strong id="answeredCount">0</strong></article>
+    <article class="stat"><span>Correct answers</span><strong id="correctCount">0</strong></article>
+    <article class="stat"><span>Study resources</span><strong id="resourceCount">0</strong></article>
+  </section>
+
+  <section class="section-head"><div><p class="eyebrow">STUDY LIBRARY</p><h2>Choose your grade</h2></div><span class="pill">16 book slots</span></section>
+  <div id="gradeGrid" class="grade-grid"></div>
+
+  <section class="workspace" id="workspace">
+    <div class="section-head"><div><p class="eyebrow">YOUR WORKSPACE</p><h2 id="workspaceTitle">Grade 12 · Mathematics</h2></div><button id="backBtn" class="btn btn-quiet">Change subject</button></div>
+    <nav class="tabs" aria-label="Study sections">
+      <button class="tab active" data-tab="textbook">Textbook</button>
+      <button class="tab" data-tab="notes">Short notes</button>
+      <button class="tab" data-tab="practice">Practice</button>
+      <button class="tab" data-tab="exams">Examinations</button>
+    </nav>
+    <div id="tabContent" class="tab-content"></div>
+  </section>
+
+  <section class="section-head"><div><p class="eyebrow">QUICK ACCESS</p><h2>Continue learning</h2></div></section>
+  <div class="quick-grid">
+    <button class="quick-card" data-quick="notes"><span>✎</span><b>Revision notes</b><small>Review key ideas</small></button>
+    <button class="quick-card" data-quick="practice"><span>◎</span><b>Practice questions</b><small>Test your understanding</small></button>
+    <button class="quick-card" data-quick="exams"><span>◷</span><b>Mock exams</b><small>Work against the clock</small></button>
+  </div>
+  <p class="footnote">Personal study prototype. Sample notes and questions are demonstrations, not official examination material. Verify curriculum and exam formats against current official sources.</p>
+</main>
+<div id="toast" role="status" class="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

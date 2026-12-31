@@ -1,0 +1,10 @@
+{
+  "name": "Biruh ESSLCE Personal Study",
+  "short_name": "Biruh ESSLCE",
+  "description": "Personal Ethiopian secondary-school exam study library",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f8fc",
+  "theme_color": "#102a43",
+  "icons": []
+}
